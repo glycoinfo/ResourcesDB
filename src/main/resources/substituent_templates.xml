@@ -1191,6 +1191,49 @@
 	</synonyms>
 </template>
 
+<template>
+	<name>methyl-phosphate</name>
+	<valence>1</valence>
+	<default_linking_position1>1</default_linking_position1>
+	<default_linking_position2></default_linking_position2>
+	<default_linkage_type1>H_AT_OH</default_linkage_type1>
+	<default_linkage_type2></default_linkage_type2>
+	<can_replace_ring_oxygen>false</can_replace_ring_oxygen>
+	<is_linkable>false</is_linkable>
+	<haworth_name>PO3Me</haworth_name>
+	<mirrored_haworth_name>MeO3P</mirrored_haworth_name>
+	<olinked_equivalent></olinked_equivalent>
+	<formula>CH4PO3</formula>
+	<atoms>
+		<atom id='1' name='P' element='P' />
+		<atom id='2' name='O1' element='O' />
+		<atom id='3' name='OH2' element='O' />
+		<atom id='4' name='OM3' element='O' />
+		<atom id='5' name='HO2' element='H' />
+		<atom id='6' name='CM' element='C' />
+		<atom id='7' name='HMa' element='H' />
+		<atom id='8' name='HMb' element='H' />
+		<atom id='9' name='HMc' element='H' />
+	</atoms>
+	<atom_connections>
+		<connection from='1' to='2' bond_order='2' />
+		<connection from='1' to='3' bond_order='1' />
+		<connection from='1' to='4' bond_order='1' />
+		<connection from='3' to='5' bond_order='1' />
+		<connection from='4' to='6' bond_order='1' />
+		<connection from='6' to='7' bond_order='1' />
+		<connection from='6' to='8' bond_order='1' />
+		<connection from='6' to='9' bond_order='1' />
+	</atom_connections>
+	<valid_linking_positions>
+		<position id='1' atom_id='1' replaced_atom_id='' bond_order='1' default_linkage_type='H_AT_OH' />
+	</valid_linking_positions>
+	<fuzzy>false</fuzzy>
+	<synonyms>
+		<primary_alias namescheme='glycoworkbench' linkage_type='H_AT_OH' residue_included='PMe' />
+	</synonyms>
+</template>
+
 <!--<template>
 	<name>pyruvate</name>
 	<valence>1</valence>
